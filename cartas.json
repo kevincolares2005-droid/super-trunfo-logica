@@ -1,0 +1,16 @@
+[
+    {
+        "nome": "Homem de Ferro",
+        "categoria": "Heróis",
+        "força": 85,
+        "velocidade": 70,
+        "inteligência": 95
+    },
+    {
+        "nome": "Hulk",
+        "categoria": "Heróis",
+        "força": 100,
+        "velocidade": 40,
+        "inteligência": 60
+    }
+]
